@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Sophia 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    overflow-x: hidden;
+    color: white;
+}
+
+/* corações flutuando */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh) scale(1); }
+    100% { transform: translateY(-10vh) scale(1.5); }
+}
+
+.container {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.btn {
+    margin-top: 30px;
+    display: inline-block;
+    padding: 14px 28px;
+    background: white;
+    color: #e75480;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: #ffe3ec;
+}
+
+.music {
+    margin-top: 25px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Música (troque o link se quiser outra música) -->
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_d0b4b7d7a3.mp3?filename=romantic-112191.mp3" type="audio/mpeg">
+</audio>
+
+<!-- corações -->
+<script>
+for(let i=0;i<20;i++){
+    let h = document.createElement("div");
+    h.className = "heart";
+    h.innerHTML = "💖";
+    h.style.left = Math.random()*100 + "vw";
+    h.style.animationDuration = (3+Math.random()*5)+"s";
+    document.body.appendChild(h);
+}
+</script>
+
+<div class="container">
+    <h1>Para Sophia Cavalcanti 💖</h1>
+
+    <p>
+        Cinco meses com você mudaram tudo.  
+        Esse site não é só uma página — é uma tentativa de transformar em algo visível o que eu sinto por você todos os dias.
+        Você é meu melhor acaso.
+    </p>
+
+    <a class="btn" href="fotos.html">Ver nossas memórias 📸</a>
+
+    <div class="music">
+        (Se a música não tocar automaticamente, clique em play no navegador)
+    </div>
+</div>
+
+</body>
+</html>
